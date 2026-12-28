@@ -104,7 +104,9 @@ An expansion card for the TS2068 that loads and saves files on a micro SD card, 
 - [zmakebas](https://github.com/ryangray/zmakebas): zmakebas with TS2068 keywords.
 
 **[Josef Jelinek](https://github.com/josef-jelinek)**
-- [TSRun](https://github.com/josef-jelinek/TSRun): the TS2068 emulator that runs in your browser.
+- [TSRun](https://github.com/josef-jelinek/TSRun): the TS2068 emulator that runs in your browser. [Try it](https://josef-jelinek.github.io/TSRun/)
+- [QLRun](https://github.com/josef-jelinek/QLRun): a Sinclair QL emulator that runs in your browser. [Try it](https://josef-jelinek.github.io/QLRun/)
+- [WU-3D](https://github.com/josef-jelinek/WU-3D): a browser re-creation of VU-3D, the 3D modeling program for the TS2068 and ZX Spectrum. [Try it](https://josef-jelinek.github.io/WU-3D/)
 
 **[LoadZX](https://github.com/LoadZX)**, the Load ZX Spectrum Museum
 - [timex_scld](https://github.com/LoadZX/timex_scld): an implementation of the Timex SCLD chip.
