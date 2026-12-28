@@ -73,6 +73,7 @@ An expansion card for the TS2068 that loads and saves files on a micro SD card, 
 - [ZX81-Tape-Reader](https://github.com/factus10/ZX81-Tape-Reader): recovers ZX81 and TS1000 programs from cassette recordings.
 - [TS-Tracker](https://github.com/factus10/TS-Tracker): PT3 music editor and player for the TS2068.
 - [WordTsar](https://github.com/factus10/WordTsar): a WordStar-style word processor for the TS2068.
+- [retro-pixel-converter](https://github.com/factus10/retro-pixel-converter): converts images to TS2068, ZX81, ZX Spectrum and other retro screen formats in your browser. [Try it](https://factus10.github.io/retro-pixel-converter/)
 
 **[Charlie Day](https://github.com/nchiker)**
 - [2068-Leap](https://github.com/nchiker/2068-Leap): a replacement TS2068 ROM with a full-screen editor and structured, compiled BASIC. [Try it](https://nchiker.github.io/TSRun/?rom=leap)
