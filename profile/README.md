@@ -1,12 +1,10 @@
-## Timex/Sinclair Team Projects
-
-Open hardware and software for the Timex/Sinclair 1000, 1500 and 2068, built by a community of owners. For the history, software and documentation of these computers, visit [timexsinclair.com](https://www.timexsinclair.com).
+Open hardware and software for the Timex/Sinclair 1000, 1500 and 2068, built by the community.
 
 **No hardware? Start here:** [run TS2068 programs in your browser](https://www.timexsinclair.com/tsrun/), or [write Sinclair BASIC in your browser](https://timex-sinclair-projects.github.io/zmakebas-plus/) and export it to tape files.
 
 ## TS-Pico
 
-An expansion card for the TS2068 that loads and saves files on a micro SD card, and serves ROM and cartridge images from its own memory. Version 3, now in prototype, adds WiFi, sound, a joystick port and a display. More at [ts-pico.com](https://ts-pico.com/).
+An expansion card for the TS2068 that loads and saves files on a micro SD card, and serves ROM and cartridge images from on board memory. Version 3, now in prototype, adds WiFi, sound, a joystick port and an optional OLED display. More at [ts-pico.com](https://ts-pico.com/).
 
 | Repository | What's there |
 |---|---|
