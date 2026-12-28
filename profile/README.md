@@ -74,6 +74,22 @@ An expansion card for the TS2068 that loads and saves files on a micro SD card, 
 - [TS-Tracker](https://github.com/factus10/TS-Tracker): PT3 music editor and player for the TS2068.
 - [WordTsar](https://github.com/factus10/WordTsar): a WordStar-style word processor for the TS2068.
 
+**[Charlie Day](https://github.com/nchiker)**
+- [2068-Leap](https://github.com/nchiker/2068-Leap): a replacement TS2068 ROM with a full-screen editor and structured, compiled BASIC. [Try it](https://nchiker.github.io/TSRun/?rom=leap)
+- [2068-Leap-C](https://github.com/nchiker/2068-Leap-C): a C compiler and editor in ROM. [Try it](https://nchiker.github.io/TSRun/?rom=leapc)
+- [2068-Leap-Forth](https://github.com/nchiker/2068-Leap-Forth): a standalone Forth system in ROM. [Try it](https://nchiker.github.io/TSRun/?rom=leapforth)
+- [2068-Leap-Desktop](https://github.com/nchiker/2068-Leap-Desktop): a graphical desktop with windows, menus and mouse support. [Try it](https://nchiker.github.io/2068-Leap-Desktop/web/?cart=desk5)
+- [2068-Leap-IDE](https://github.com/nchiker/2068-Leap-IDE): write, run and debug Leap BASIC in your browser. [Try it](https://nchiker.github.io/2068-Leap-IDE/)
+- [TS2068 Hardware Lab](https://github.com/nchiker/2068-Hardware-IDE): try out "what if" TS2068 hardware in your browser. [Try it](https://nchiker.github.io/2068-Hardware-IDE/)
+
+**[Jon Becker](https://github.com/jon0x0)**
+- [ts2068](https://github.com/jon0x0/ts2068): games, demos, cartridge conversions, CP/M 2.2, diagnostics and PicoCart accelerator projects. [Project hub](https://jon0x0.github.io/ts2068/)
+- [TSWriter](https://github.com/jon0x0/TSWriter): a word processor with proportional fonts, color and pictures.
+- [berzerk_ts2068](https://github.com/jon0x0/berzerk_ts2068): Berzerk for the TS2068. [Play it](https://jon0x0.github.io/berzerk_ts2068/)
+- [speech2ay](https://github.com/jon0x0/speech2ay): turns speech and sound effects into AY sound chip data. [Try it](https://jon0x0.github.io/speech2ay/)
+- [TSVideoCodec](https://github.com/jon0x0/TSVideoCodec): an experimental video encoder and player for the TS2068.
+- [AISkill_TS2068](https://github.com/jon0x0/AISkill_TS2068): AI skills, tools and technical references for TS2068 development.
+
 **[ohnosec](https://github.com/ohnosec)**
 - [Pico ZX Printer](https://github.com/ohnosec/ZXPrinter): emulates a ZX Printer or TS2040 and saves the printout as an image or text.
 - [ZXPrinterLibrary](https://github.com/ohnosec/ZXPrinterLibrary): Arduino library that drives a ZX, TS2040 or Alphacom 32 printer.
