@@ -1,43 +1,100 @@
-## Hi!
+## Timex/Sinclair Team Projects
 
-This GitHub site is a place where you can find projects for the Timex/Sinclair 1000, 1500 and 2068 computers. Here are some of our featured projects:
+Open hardware and software for the Timex/Sinclair 1000, 1500 and 2068, built by a community of owners. For the history, software and documentation of these computers, visit [timexsinclair.com](https://www.timexsinclair.com).
 
-### [TS-Pico](https://github.com/timex-sinclair-projects/TS-Pico)
-A modern file storage system and development platform for the Timex/Sinclair 2068. Allows you to load/save files on SD cards. Includes 512KB of SRAM and 512KB of Flash ROM, both of which are user-programmable.
+**No hardware? Start here:** [run TS2068 programs in your browser](https://www.timexsinclair.com/tsrun/), or [write Sinclair BASIC in your browser](https://timex-sinclair-projects.github.io/zmakebas-plus/) and export it to tape files.
 
-### [PicoVideo](https://github.com/timex-sinclair-projects/PicoVideo)
-A board that uses a Raspberry Pi Pico to generate video for the TS2068. This project provides clearer video and some expanded video functionality.
+## TS-Pico
 
-### [TS2068 Typefaces](https://github.com/timex-sinclair-projects/TS2068-typeface)
-Typeface files that include the special quirks of the TS 2068 font. OTF, TTF and web fonts are available.
+An expansion card for the TS2068 that loads and saves files on a micro SD card, and serves ROM and cartridge images from its own memory. Version 3, now in prototype, adds WiFi, sound, a joystick port and a display. More at [ts-pico.com](https://ts-pico.com/).
 
-## Related GitHubs
+| Repository | What's there |
+|---|---|
+| [tspico-firmware-build](https://github.com/timex-sinclair-projects/tspico-firmware-build) | Current firmware: [downloads](https://github.com/timex-sinclair-projects/tspico-firmware-build/releases), [user manual](https://github.com/timex-sinclair-projects/tspico-firmware-build/blob/main/docs/manual/user-manual.md) and [programmer's manual](https://github.com/timex-sinclair-projects/tspico-firmware-build/blob/main/docs/manual/programmers-manual.md) |
+| [tspico-hardware](https://github.com/timex-sinclair-projects/tspico-hardware) | Board designs, v2.2 to v3, and cases |
+| [TS-Pico](https://github.com/timex-sinclair-projects/TS-Pico) | The original project repository and [wiki](https://github.com/timex-sinclair-projects/TS-Pico/wiki) |
+| [PicoTerm](https://github.com/timex-sinclair-projects/PicoTerm) | Terminal program for the v3 card's WiFi modem |
 
-### [ohnosec](https://github.com/ohnosec)
-TS Team member **ohnosec's** projects include:
-- [Pico ZX Printer](https://github.com/ohnosec/ZXPrinter) - an add-on for the Sinclair ZX81, Timex/Sinclair 1000, Sinclair ZX Spectrum and Timex/Sinclair 2068 that emulates a ZX Printer or Timex/Sinclair 2040 printer. Captures the output of LPRINT, LLIST, COPY from the bus edge connector and saves the "printout" to an image file. Also OCRs the output as plain text. Can save the output to an on-board SD card and you can view its captures via a web browser, connected to the device via USB or Wifi.
-- [zmakebas](https://github.com/ohnosec/zmakebas) - a fork of the main [zmakebas](https://github.com/chris-y/zmakebas) that includes Timex/Sinclair 2068 BASIC keywords.
-- [ZXPrinterLibrary](https://github.com/ohnosec/ZXPrinterLibrary) - Arduino library to drive a ZX, TS2040, or Alphacom 32 printer. The code runs on an Arduino Uno with a ZXPS shield.
+## Hardware
 
-### [Ryan Gray](https://github.com/ryangray)
-TS Team member **Ryan's** projects include:
-- [zmakebas]([https://github.com/ohnosec/zmakebas](https://github.com/ryangray/zmakebas)) - a fork of the main [zmakebas](https://github.com/chris-y/zmakebas) that includes Timex/Sinclair 2068 BASIC keywords.
-- [thief](https://github.com/ryangray/thief) - A game for the Timex Sinclair 2068.
-- [quickfont](https://github.com/ryangray/quickfont) - A font editor for the ZX Spectrum and Timex-Sinclair 2068.
-- [ts-pico-commander](https://github.com/ryangray/ts-pico-commander) - A file navigator, manager, and loader for use with the TS-Pico file storage and dev board for the Timex Sinclair 2068.
-- [zx81-utils](https://github.com/ryangray/zx81-utils) - Several utilities for ZX81 emulator .P files with some crossing over to Spectrum emulator .tap files.
+### Video
 
-### [LoadZX](https://github.com/LoadZX) 
-The Load ZX Spectrum Museum posts their projects here.
-- [Timex SCLD](https://github.com/LoadZX/timex_scld) - an implementation of the Timex TC2068 SCLD as can be found in Timex models TC2048 and TC2068.
+- [PicoVideo](https://github.com/timex-sinclair-projects/PicoVideo): VGA video for the TS2068 from a Raspberry Pi Pico, with a clearer picture and new modes, including 80 columns. [Documentation](https://timex-sinclair-projects.github.io/PicoVideo/)
+- [PicoVideoHDMI](https://github.com/timex-sinclair-projects/PicoVideoHDMI): TS2068 video and sound over HDMI. *Early work.*
+- [ts2068-video-digitizer](https://github.com/timex-sinclair-projects/ts2068-video-digitizer): a modern frame grabber compatible with the 1987 digitizer's software. *In design.*
 
-<!--
+### Memory and cartridges
 
-**Here are some ideas to get you started:**
+- [2068PicoCart](https://github.com/timex-sinclair-projects/2068PicoCart): a dock cartridge you load over USB, like a thumb drive.
+- [TS-2068-Megabank](https://github.com/timex-sinclair-projects/TS-2068-Megabank): 4 MB of expansion-bank RAM, with a RAM disk, for use with the TS-Pico v3.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### Expansion
+
+- TS2068 bus extenders: [four slots](https://github.com/timex-sinclair-projects/TS2068_Extender), [three slots](https://github.com/timex-sinclair-projects/TS2068_3Slot_Extender) or [two slots](https://github.com/timex-sinclair-projects/TS2068_2Slot_Extender) (*two-slot design untested*).
+- [TS-2060](https://github.com/timex-sinclair-projects/TS-2060): a re-creation of the Timex/Sinclair 2060 Bus Expansion Unit.
+- [openspand-smd](https://github.com/timex-sinclair-projects/openspand-smd): a surface-mount version of the OpenSpand all-in-one expansion for the ZX81 and TS1000. *Prototype.*
+- [Pico-2-Universal-Board](https://github.com/timex-sinclair-projects/Pico-2-Universal-Board): connects an RP2350B board to a 5-volt Z80 bus.
+
+### Speech, communications and input
+
+- [Pico-Speech-Synth-2068](https://github.com/timex-sinclair-projects/Pico-Speech-Synth-2068): a Pico in place of the SP0256-AL2 speech chip, for the TS1000 and TS2068.
+- [TS-2050-Wifi](https://github.com/timex-sinclair-projects/TS-2050-Wifi): a Pico W that stands in for the TS2050 modem.
+- [ts2068-mouse](https://github.com/timex-sinclair-projects/ts2068-mouse): a mouse interface for the TS2068. *In design.*
+
+### Keycaps and 3D prints
+
+- [TS2068-keycaps](https://github.com/timex-sinclair-projects/TS2068-keycaps): keycaps for a full-size replacement keyboard.
+- [3d-prints](https://github.com/timex-sinclair-projects/3d-prints): a TS1000 keyboard, a TS2068 cartridge door and more, with links to the cases for our boards.
+
+## Emulators
+
+- [ts2068-p4](https://github.com/timex-sinclair-projects/ts2068-p4): a standalone TS2068 with a TS-Pico, on a 7-inch ESP32-P4 display panel. [Project site](https://timex-sinclair-projects.github.io/ts2068-p4/)
+- [ts2068-esp32](https://github.com/timex-sinclair-projects/ts2068-esp32): a standalone TS2068 on the Olimex ESP32-SBC-FabGL. *Early work.*
+- Desktop emulators with a TS-Pico built in: [Fuse](https://github.com/timex-sinclair-projects/fuse-tspico), [Fuse for macOS](https://github.com/timex-sinclair-projects/fuse-for-macos-tspico) and [ZEsarUX](https://github.com/timex-sinclair-projects/zesarux-tspico).
+
+## Programming and file tools
+
+- [zmakebas-plus](https://github.com/timex-sinclair-projects/zmakebas-plus): a BASIC editor with syntax checking that exports TAP, P and WAV files. [Try it](https://timex-sinclair-projects.github.io/zmakebas-plus/)
+- [zmakebas-py](https://github.com/timex-sinclair-projects/zmakebas-py): the zmakebas command-line tool, ported to Python.
+- [ts2068forth](https://github.com/timex-sinclair-projects/ts2068forth): fig-FORTH for the TS2068, on tape or cartridge.
+- [2068-TAP-To-Cart](https://github.com/timex-sinclair-projects/2068-TAP-To-Cart): turns a TAP file into a cartridge image. [Try it](https://timex-sinclair-projects.github.io/2068-TAP-To-Cart/)
+- [TS-2068-Disk-Imaging-Tools](https://github.com/timex-sinclair-projects/TS-2068-Disk-Imaging-Tools): extracts files from AERCO, Larken, Oliger, Zebra and other disk images.
+- [TS-program-capture](https://github.com/timex-sinclair-projects/TS-program-capture): records video of programs running in Fuse.
+
+## Reference
+
+- [TS2068 List Archive](https://timex-sinclair-projects.github.io/ts2068-list-archive/): searchable archive of the TS2068 mailing list, with topic summaries.
+- [TS2068-Ref-Library](https://github.com/timex-sinclair-projects/TS2068-Ref-Library): ROM images and disassemblies.
+- [TS2068-typeface](https://github.com/timex-sinclair-projects/TS2068-typeface): the TS2068 character set as fonts.
+
+## Projects by team members and friends
+
+**[David Anderson](https://github.com/factus10)**
+- [TS2068-Disk-Explorer](https://github.com/factus10/TS2068-Disk-Explorer): desktop app for browsing TS2068 and Spectrum disk images and tape files.
+- [TS-2068-TAP-Explorer](https://github.com/factus10/TS-2068-TAP-Explorer): view, edit and assemble TAP files.
+- [ZX81-Tape-Reader](https://github.com/factus10/ZX81-Tape-Reader): recovers ZX81 and TS1000 programs from cassette recordings.
+- [TS-Tracker](https://github.com/factus10/TS-Tracker): PT3 music editor and player for the TS2068.
+- [WordTsar](https://github.com/factus10/WordTsar): a WordStar-style word processor for the TS2068.
+
+**[ohnosec](https://github.com/ohnosec)**
+- [Pico ZX Printer](https://github.com/ohnosec/ZXPrinter): emulates a ZX Printer or TS2040 and saves the printout as an image or text.
+- [ZXPrinterLibrary](https://github.com/ohnosec/ZXPrinterLibrary): Arduino library that drives a ZX, TS2040 or Alphacom 32 printer.
+- [zmakebas](https://github.com/ohnosec/zmakebas): zmakebas with TS2068 keywords.
+
+**[Ryan Gray](https://github.com/ryangray)**
+- [ts-pico-commander](https://github.com/ryangray/ts-pico-commander): file navigator, manager and loader for the TS-Pico.
+- [thief](https://github.com/ryangray/thief): a game for the TS2068.
+- [quickfont](https://github.com/ryangray/quickfont): font editor for the TS2068 and ZX Spectrum.
+- [ts-calprint](https://github.com/ryangray/ts-calprint): calendar printer for the TS2068 and ZX Spectrum.
+- [zx81-utils](https://github.com/ryangray/zx81-utils): utilities for ZX81 .P files.
+- [zmakebas](https://github.com/ryangray/zmakebas): zmakebas with TS2068 keywords.
+
+**[Josef Jelinek](https://github.com/josef-jelinek)**
+- [TSRun](https://github.com/josef-jelinek/TSRun): the TS2068 emulator that runs in your browser.
+
+**[LoadZX](https://github.com/LoadZX)**, the Load ZX Spectrum Museum
+- [timex_scld](https://github.com/LoadZX/timex_scld): an implementation of the Timex SCLD chip.
+
+## Get involved
+
+Report a bug or suggest an improvement in the project's own repository. For questions and conversation, join the [TS2068 group on groups.io](https://ts2068.groups.io/g/main).
